@@ -1,7 +1,6 @@
 "use client";
 
-import { Mail, Phone, Linkedin, MapPin, ArrowRight } from "lucide-react";
-import { Button } from "@/components/ui/button";
+import { Mail, Phone, Linkedin, MapPin } from "lucide-react";
 import Link from "next/link";
 import { motion } from "framer-motion";
 
@@ -92,21 +91,6 @@ export function Contact() {
             );
           })}
         </div>
-
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ delay: 0.4, duration: 0.6 }}
-          className="text-center"
-        >
-          <Button asChild size="lg" className="group">
-            <Link href="mailto:saziyanaaz2306@gmail.com" className="flex items-center gap-2">
-              Send Email
-              <ArrowRight className="h-4 w-4 group-hover:translate-x-1 transition-transform" />
-            </Link>
-          </Button>
-        </motion.div>
       </motion.div>
     </section>
   );

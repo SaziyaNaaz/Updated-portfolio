@@ -4,7 +4,7 @@ import { About } from "@/components/sections/about";
 import { Experience } from "@/components/sections/experience";
 import { Skills } from "@/components/sections/skills";
 import { Projects } from "@/components/sections/projects";
-import { Testimonials } from "@/components/sections/testimonials";
+import { Publications } from "@/components/sections/publications";
 import { Contact } from "@/components/sections/contact";
 import { StarParticles } from "@/components/star-particles";
 
@@ -13,13 +13,13 @@ export default function Home() {
     <>
       <StarParticles />
       <Header />
-      <main className="bg-slate-900 relative z-10">
+      <main className="relative z-10">
         <Hero />
-        <Projects />
         <About />
-        <Skills />
         <Experience />
-        <Testimonials />
+        <Skills />
+        <Projects />
+        <Publications />
         <Contact />
       </main>
     </>

@@ -12,7 +12,7 @@ export function About() {
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}
         transition={{ duration: 0.6 }}
-        className="max-w-4xl mx-auto"
+        className="max-w-7xl mx-auto"
       >
         <p className="text-sm md:text-base text-muted-foreground font-medium tracking-wide uppercase mb-4">
           Know About Me
@@ -27,7 +27,7 @@ export function About() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ delay: 0.2, duration: 0.6 }}
-            className="text-lg leading-relaxed"
+            className="text-xl md:text-2xl leading-relaxed"
           >
             I&apos;m Saziya Naaz, a proactive frontend developer passionate about creating dynamic web experiences. From frontend to full-stack, I thrive on solving complex problems with clean, efficient code. My expertise spans Vue.js, Nuxt.js, React.js, and Next.js, and I&apos;m always eager to learn more.
           </motion.p>
@@ -36,7 +36,7 @@ export function About() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ delay: 0.3, duration: 0.6 }}
-            className="text-lg leading-relaxed"
+            className="text-xl md:text-2xl leading-relaxed"
           >
             I&apos;m a Frontend Developer based in Bhilai, Chhattisgarh, with
             over a year of experience building modern web applications. Since
@@ -49,7 +49,7 @@ export function About() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ delay: 0.4, duration: 0.6 }}
-            className="text-lg leading-relaxed"
+            className="text-xl md:text-2xl leading-relaxed"
           >
             When I&apos;m not immersed in work, I&apos;m exploring new ideas and staying curious. Life&apos;s about balance, and I love embracing every part of it. I believe in waking up each day eager to make a difference!
           </motion.p>

@@ -3,8 +3,8 @@
 export function Experience() {
   const experiences = [
     {
-      company: "GimBooks",
-      position: "Frontend Developer",
+      company: "Gim Info Solutions Pvt Ltd. (GimBooks)",
+      position: "SDE1",
       period: "August 2024 - Present",
       description:
         "Leading business accounting app with 40L+ downloads, 1Cr+ invoices, 7L+ E-Way bills, and 5K+ GST returns.",
@@ -14,8 +14,8 @@ export function Experience() {
           tech: ["Nuxt.js", "Vuetify", "Vuex"],
           modules: [
             "Invoice ↔ Challan Conversion",
-            "Document Restore, Refund Vouchers",
-            "E-WayBill 2FA, Balance Sheet, P&L",
+            "Document Restore", "Refund Vouchers",
+            "E-WayBill 2FA","Balance Sheet and P&L",
             "Third Party Integrations - Digital Signature (eMudhra) Integration, Ryze Implementation",
           ],
         },
@@ -23,13 +23,13 @@ export function Experience() {
           name: "Jewellery CRM",
           tech: ["React", "Next.js", "Tailwind CSS", "ShadCN UI"],
           description:
-            "CRM system for jewellery stores to manage customers, sales, visits, leads, and referrals.",
+            "CRM system for jewellery stores to manage customers, sales, visits, leads, and referrals. Implemented an inbox section with WebSocket integration, enabling seamless real-time two-way communication for instant messaging and notifications.",
         },
       ],
     },
     {
       company: "CodeNicely Software Services LLP",
-      position: "Frontend Developer",
+      position: "Associate Software Developer",
       period: "January 2024 - August 2024",
       projects: [
         {
@@ -55,40 +55,41 @@ export function Experience() {
 
   return (
     <section id="experience" className="container py-20">
-      <h2 className="text-3xl md:text-4xl font-bold mb-12">Work Experience</h2>
-      <div className="space-y-12">
+      <div className="w-[60%] mx-auto">
+        <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-12">Work Experience</h2>
+        <div className="space-y-12 ml-4 md:ml-6 lg:ml-8">
         {experiences.map((exp, idx) => (
           <div key={idx} className="border-l-2 border-primary pl-6 relative">
             <div className="absolute -left-[9px] top-0 h-4 w-4 rounded-full bg-primary"></div>
             <div className="space-y-2">
-              <h3 className="text-2xl font-semibold">{exp.position}</h3>
-              <p className="text-lg text-primary font-medium">{exp.company}</p>
-              <p className="text-sm text-muted-foreground">{exp.period}</p>
+              <h3 className="text-2xl md:text-3xl font-semibold">{exp.position}</h3>
+              <p className="text-xl md:text-2xl lg:text-3xl text-yellow-400 font-medium">{exp.company}</p>
+              <p className="text-lg md:text-xl lg:text-2xl text-muted-foreground font-bold">{exp.period}</p>
               {exp.description && (
-                <p className="text-muted-foreground mt-4">{exp.description}</p>
+                <p className="text-muted-foreground mt-4 text-lg md:text-xl lg:text-2xl">{exp.description}</p>
               )}
               <div className="mt-6 space-y-6">
                 {exp.projects.map((project, pIdx) => (
-                  <div key={pIdx} className="bg-card p-4 rounded-lg border">
-                    <h4 className="font-semibold text-lg mb-2">{project.name}</h4>
+                  <div key={pIdx} className="space-y-3">
+                    <h4 className="font-semibold text-2xl md:text-3xl lg:text-4xl mb-2">{project.name}</h4>
                     <div className="flex flex-wrap gap-2 mb-3">
                       {project.tech.map((tech, tIdx) => (
                         <span
                           key={tIdx}
-                          className="px-3 py-1 bg-secondary text-secondary-foreground rounded-full text-sm"
+                          className="px-3 py-1 bg-secondary text-secondary-foreground rounded-full text-lg md:text-xl"
                         >
                           {tech}
                         </span>
                       ))}
                     </div>
                     {project.description && (
-                      <p className="text-muted-foreground text-sm">
+                      <p className="text-muted-foreground text-lg md:text-xl lg:text-2xl">
                         {project.description}
                       </p>
                     )}
-                    {project.modules && (
-                      <ul className="list-disc list-inside text-sm text-muted-foreground mt-2 space-y-1">
-                        {project.modules.map((module, mIdx) => (
+                    {'modules' in project && project.modules && (
+                      <ul className="list-disc list-inside text-lg md:text-xl lg:text-2xl text-muted-foreground mt-2 space-y-1">
+                        {project.modules.map((module: string, mIdx: number) => (
                           <li key={mIdx}>{module}</li>
                         ))}
                       </ul>
@@ -99,6 +100,7 @@ export function Experience() {
             </div>
           </div>
         ))}
+        </div>
       </div>
     </section>
   );

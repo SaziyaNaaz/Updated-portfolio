@@ -3,27 +3,24 @@
 import { ExternalLink, Github, ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { motion } from "framer-motion";
-import Image from "next/image";
 
 export function Projects() {
   const projects = [
     {
       name: "AI Career Coach",
       description:
-        "Personal project focused on career guidance using AI technology. Built with modern web technologies to provide intelligent career recommendations and guidance.",
+        "A comprehensive AI-powered career development platform. Initially downloaded from the internet, I rebuilt this project according to my requirements with several customizations and improvements. I also removed some advanced features or functionalities to streamline the platform. Features personalized career guidance, interview preparation with role-specific questions, industry insights, and ATS-optimized resume creation.",
       category: "Personal Project",
       tags: ["Next.js", "React", "TypeScript", "AI Integration", "Tailwind CSS"],
-      image: "/project-placeholder.jpg",
-      link: "#",
+      link: "https://ai-career-coach-j9xf.onrender.com/",
       github: "#",
     },
     {
       name: "Alumni Network System",
       description:
-        "A comprehensive system to connect and manage alumni networks for educational institutions. Features include user profiles, event management, and networking capabilities.",
+        "A comprehensive system to connect and manage alumni networks for educational institutions. Built during my vocational training period. Features include user profiles, event management, and networking capabilities. The project is currently not deployed yet.",
       category: "Personal Project",
-      tags: ["Vue.js", "Nuxt.js", "Vuex", "Node.js", "MongoDB"],
-      image: "/project-placeholder.jpg",
+      tags: [],
       link: "#",
       github: "#",
     },
@@ -36,7 +33,7 @@ export function Projects() {
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}
         transition={{ duration: 0.6 }}
-        className="mb-16"
+        className="mb-16 text-center"
       >
         <p className="text-sm md:text-base text-muted-foreground font-medium tracking-wide uppercase mb-4">
           Featured Case Studies
@@ -44,7 +41,7 @@ export function Projects() {
         <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-4">
           Curated work
         </h2>
-        <p className="text-lg text-muted-foreground max-w-2xl">
+        <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
           A collection of projects showcasing innovative web development and modern UI/UX design.
         </p>
       </motion.div>
@@ -59,19 +56,8 @@ export function Projects() {
             transition={{ duration: 0.6, delay: idx * 0.2 }}
             className="group"
           >
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
-              <div className={`order-2 ${idx % 2 === 0 ? "lg:order-1" : "lg:order-2"}`}>
-                <div className="relative w-full aspect-video rounded-lg overflow-hidden bg-muted border">
-                  <Image
-                    src={project.image}
-                    alt={project.name}
-                    fill
-                    className="object-cover group-hover:scale-105 transition-transform duration-500"
-                  />
-                </div>
-              </div>
-              
-              <div className={`space-y-6 ${idx % 2 === 0 ? "lg:order-2" : "lg:order-1"}`}>
+            <div className="grid grid-cols-1 gap-8 items-center max-w-2xl mx-auto">
+              <div className="space-y-6 text-center">
                 <div>
                   <span className="text-sm text-muted-foreground uppercase tracking-wide">
                     {project.category}
@@ -84,7 +70,7 @@ export function Projects() {
                   </p>
                 </div>
 
-                <div className="flex flex-wrap gap-2">
+                <div className="flex flex-wrap gap-2 justify-center">
                   {project.tags.map((tag, tagIdx) => (
                     <span
                       key={tagIdx}
@@ -95,7 +81,7 @@ export function Projects() {
                   ))}
                 </div>
 
-                <div className="flex items-center gap-4 pt-4">
+                <div className="flex items-center gap-4 pt-4 justify-center">
                   {project.link !== "#" && (
                     <Button variant="outline" asChild>
                       <a
