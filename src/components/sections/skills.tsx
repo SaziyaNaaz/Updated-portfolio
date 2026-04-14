@@ -75,7 +75,7 @@ export function Skills() {
   const skillCategories = [
     {
       title: "Programming Languages",
-      skills: ["JavaScript", "Java", "TypeScript"],
+      skills: ["JavaScript", "Java", "TypeScript", "Python"],
     },
     {
       title: "Front-End",

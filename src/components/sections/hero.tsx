@@ -115,7 +115,7 @@ export function Hero() {
           {/* Circular Image */}
           <div className="relative w-64 h-64 md:w-80 md:h-80 lg:w-96 lg:h-96 rounded-full overflow-hidden shadow-2xl z-10">
             <Image
-              src="/profile-img.jpeg"
+              src="/port-prf.jpeg"
               alt="Saziya Naaz"
               fill
               className="object-contain"
@@ -131,7 +131,8 @@ export function Hero() {
           transition={{ delay: 0.6, duration: 0.6 }}
           className="text-lg md:text-xl text-gray-300 max-w-4xl leading-relaxed text-center mb-8"
         >
-          Innovative and result-driven Frontend Developer with experience since January 2024 till now a strong foundation in modern JavaScript frameworks, particularly Vue.js and Nuxt.js, bringing 1+ years of experience in building dynamic and responsive web applications. Skilled in crafting clean, maintainable code and collaborating cross-functionally to deliver seamless UI/UX. Passionate about performance optimization, component-based architecture, and keeping up with the latest frontend trends.
+          Innovative and result-driven <b>Frontend Developer</b> with experience since January 2024 till now a strong foundation in modern JavaScript frameworks, particularly Vue.js and Nuxt.js, bringing <b>2+ years of experience</b> in building dynamic and responsive web applications.
+           Skilled in crafting clean, maintainable code and collaborating cross-functionally to deliver seamless UI/UX. Passionate about performance optimization, component-based architecture, and keeping up with the latest frontend trends.
         </motion.p>
 
         {/* Resume Link */}

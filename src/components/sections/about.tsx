@@ -29,7 +29,7 @@ export function About() {
             transition={{ delay: 0.2, duration: 0.6 }}
             className="text-xl md:text-2xl leading-relaxed"
           >
-            I&apos;m Saziya Naaz, a proactive frontend developer passionate about creating dynamic web experiences. From frontend to full-stack, I thrive on solving complex problems with clean, efficient code. My expertise spans Vue.js, Nuxt.js, React.js, and Next.js, and I&apos;m always eager to learn more.
+            I&apos;m Saziya Naaz, a <b>proactive frontend developer</b> passionate about creating dynamic web experiences. From frontend to full-stack, I thrive on solving complex problems with clean, efficient code. My expertise spans Vue.js, Nuxt.js, React.js, and Next.js, and I&apos;m always eager to learn more.
           </motion.p>
           <motion.p
             initial={{ opacity: 0, y: 10 }}

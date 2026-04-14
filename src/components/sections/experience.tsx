@@ -14,9 +14,13 @@ export function Experience() {
           tech: ["Nuxt.js", "Vuetify", "Vuex"],
           modules: [
             "Invoice ↔ Challan Conversion",
-            "Document Restore", "Refund Vouchers",
-            "E-WayBill 2FA","Balance Sheet and P&L",
+            "Document Restore : Permanent Delete",
+            "Refund Vouchers",
+            "E-WayBill 2FA",
+            "Balance Sheet and P&L",
             "Third Party Integrations - Digital Signature (eMudhra) Integration, Ryze Implementation",
+            "Upgrade UI to Version 2 : Payment Receipt, Payments Made, Purchase",
+            "Implemented Logout from All Devices",
           ],
         },
         {
